@@ -5,7 +5,7 @@
 
 # The only stage that names the Node.js image, so its version stands in one place. The major version must be the one
 # of .nvmrc; scripts/image.sh checks that before the build. Dependabot keeps the pinned minor version up to date.
-FROM docker.io/library/node:26.13-slim AS base
+FROM docker.io/library/node:26.14-slim AS base
 
 # The dependencies of the project. The postinstall script runs `prisma generate`, which needs the schema and the
 # Prisma configuration.
